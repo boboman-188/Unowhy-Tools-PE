@@ -39,7 +39,7 @@
             this.closebtn.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.closebtn.Location = new System.Drawing.Point(12, 12);
             this.closebtn.Name = "closebtn";
-            this.closebtn.Size = new System.Drawing.Size(119, 91);
+            this.closebtn.Size = new System.Drawing.Size(119, 43);
             this.closebtn.TabIndex = 0;
             this.closebtn.Text = "Cancel";
             this.closebtn.UseVisualStyleBackColor = true;
@@ -49,7 +49,7 @@
             // 
             this.rebootbtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.rebootbtn.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.rebootbtn.Location = new System.Drawing.Point(137, 61);
+            this.rebootbtn.Location = new System.Drawing.Point(137, 12);
             this.rebootbtn.Name = "rebootbtn";
             this.rebootbtn.Size = new System.Drawing.Size(119, 43);
             this.rebootbtn.TabIndex = 2;
@@ -61,7 +61,7 @@
             // 
             this.shutbtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.shutbtn.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.shutbtn.Location = new System.Drawing.Point(137, 12);
+            this.shutbtn.Location = new System.Drawing.Point(262, 12);
             this.shutbtn.Name = "shutbtn";
             this.shutbtn.Size = new System.Drawing.Size(119, 43);
             this.shutbtn.TabIndex = 1;
@@ -74,7 +74,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Black;
-            this.ClientSize = new System.Drawing.Size(271, 115);
+            this.ClientSize = new System.Drawing.Size(394, 67);
             this.ControlBox = false;
             this.Controls.Add(this.shutbtn);
             this.Controls.Add(this.rebootbtn);
