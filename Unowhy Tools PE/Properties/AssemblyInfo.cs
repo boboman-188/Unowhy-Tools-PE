@@ -8,9 +8,9 @@ using System.Runtime.InteropServices;
 [assembly: AssemblyTitle("Unowhy Tools PE")]
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
-[assembly: AssemblyCompany("Lenovo")]
-[assembly: AssemblyProduct("Unowhy Tools PE")]
-[assembly: AssemblyCopyright("Copyright © Lenovo 2024")]
+[assembly: AssemblyCompany("STY Inc. (STY1001)")]
+[assembly: AssemblyProduct("Unowhy Tools")]
+[assembly: AssemblyCopyright("")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 
