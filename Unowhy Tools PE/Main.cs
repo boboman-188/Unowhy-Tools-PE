@@ -45,7 +45,7 @@ namespace Unowhy_Tools_PE
 
         private void utbubtn_Click(object sender, EventArgs e)
         {
-            Process.Start("cmd.exe", "/k \"utbu\\AutoFlash.bat\"");
+            Process.Start("cmd.exe", "/k \"utbu\\UTBU.bat\"");
         }
 
         private void wlubtn_Click(object sender, EventArgs e)
