@@ -25,7 +25,9 @@ namespace Unowhy_Tools_PE
         private void powerbtn_Click(object sender, EventArgs e)
         {
             var power = new Power();
+            this.Visible = false;
             power.ShowDialog();
+            this.Visible = true;
         }
 
         private void cmdbtn_Click(object sender, EventArgs e)
