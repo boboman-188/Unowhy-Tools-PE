@@ -25,11 +25,13 @@ namespace Unowhy_Tools_PE
         private void shutbtn_Click(object sender, EventArgs e)
         {
             Process.Start("wpeutil", "shutdown");
+            Application.Exit();
         }
 
         private void rebootbtn_Click(object sender, EventArgs e)
         {
             Process.Start("wpeutil", "reboot");
+            Application.Exit();
         }
     }
 }
