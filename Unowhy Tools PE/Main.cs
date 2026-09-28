@@ -54,5 +54,10 @@ namespace Unowhy_Tools_PE
         {
             Process.Start("wlu\\WLU.exe");
         }
+
+        private void cmdrbtn_Click(object sender, EventArgs e)
+        {
+            Process.Start("cmd.exe", "/k \"cmdr\\CortexMDR.bat\"");
+        }
     }
 }

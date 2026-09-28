@@ -34,17 +34,20 @@
             this.powerbtn = new System.Windows.Forms.Button();
             this.utbubtn = new System.Windows.Forms.Button();
             this.label1 = new System.Windows.Forms.Label();
+            this.wlubtn = new System.Windows.Forms.Button();
+            this.label2 = new System.Windows.Forms.Label();
+            this.cmdrbtn = new System.Windows.Forms.Button();
             this.pictureBox5 = new System.Windows.Forms.PictureBox();
             this.pictureBox4 = new System.Windows.Forms.PictureBox();
             this.pictureBox3 = new System.Windows.Forms.PictureBox();
+            this.pictureBox7 = new System.Windows.Forms.PictureBox();
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
             this.pictureBox6 = new System.Windows.Forms.PictureBox();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            this.wlubtn = new System.Windows.Forms.Button();
-            this.label2 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox7)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
@@ -55,7 +58,7 @@
             this.lsprbtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.lsprbtn.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lsprbtn.ForeColor = System.Drawing.Color.White;
-            this.lsprbtn.Location = new System.Drawing.Point(52, 212);
+            this.lsprbtn.Location = new System.Drawing.Point(52, 255);
             this.lsprbtn.Name = "lsprbtn";
             this.lsprbtn.Size = new System.Drawing.Size(165, 37);
             this.lsprbtn.TabIndex = 0;
@@ -68,7 +71,7 @@
             this.eppbtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.eppbtn.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.eppbtn.ForeColor = System.Drawing.Color.White;
-            this.eppbtn.Location = new System.Drawing.Point(52, 255);
+            this.eppbtn.Location = new System.Drawing.Point(52, 298);
             this.eppbtn.Name = "eppbtn";
             this.eppbtn.Size = new System.Drawing.Size(336, 37);
             this.eppbtn.TabIndex = 1;
@@ -81,7 +84,7 @@
             this.cmdbtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.cmdbtn.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cmdbtn.ForeColor = System.Drawing.Color.White;
-            this.cmdbtn.Location = new System.Drawing.Point(52, 298);
+            this.cmdbtn.Location = new System.Drawing.Point(52, 341);
             this.cmdbtn.Name = "cmdbtn";
             this.cmdbtn.Size = new System.Drawing.Size(336, 37);
             this.cmdbtn.TabIndex = 2;
@@ -94,7 +97,7 @@
             this.powerbtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.powerbtn.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.powerbtn.ForeColor = System.Drawing.Color.White;
-            this.powerbtn.Location = new System.Drawing.Point(52, 341);
+            this.powerbtn.Location = new System.Drawing.Point(52, 384);
             this.powerbtn.Name = "powerbtn";
             this.powerbtn.Size = new System.Drawing.Size(336, 37);
             this.powerbtn.TabIndex = 3;
@@ -123,7 +126,43 @@
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(60, 13);
             this.label1.TabIndex = 6;
-            this.label1.Text = "Version 5.0";
+            this.label1.Text = "Version 6.0";
+            // 
+            // wlubtn
+            // 
+            this.wlubtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.wlubtn.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.wlubtn.ForeColor = System.Drawing.Color.White;
+            this.wlubtn.Location = new System.Drawing.Point(223, 255);
+            this.wlubtn.Name = "wlubtn";
+            this.wlubtn.Size = new System.Drawing.Size(165, 37);
+            this.wlubtn.TabIndex = 0;
+            this.wlubtn.Text = "Windows Locking Unlocker";
+            this.wlubtn.UseVisualStyleBackColor = true;
+            this.wlubtn.Click += new System.EventHandler(this.wlubtn_Click);
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.ForeColor = System.Drawing.Color.White;
+            this.label2.Location = new System.Drawing.Point(12, 148);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(66, 13);
+            this.label2.TabIndex = 6;
+            this.label2.Text = "by STY1001";
+            // 
+            // cmdrbtn
+            // 
+            this.cmdrbtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.cmdrbtn.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cmdrbtn.ForeColor = System.Drawing.Color.White;
+            this.cmdrbtn.Location = new System.Drawing.Point(51, 212);
+            this.cmdrbtn.Name = "cmdrbtn";
+            this.cmdrbtn.Size = new System.Drawing.Size(336, 37);
+            this.cmdrbtn.TabIndex = 1;
+            this.cmdrbtn.Text = "CortexMDR";
+            this.cmdrbtn.UseVisualStyleBackColor = true;
+            this.cmdrbtn.Click += new System.EventHandler(this.cmdrbtn_Click);
             // 
             // pictureBox5
             // 
@@ -138,7 +177,7 @@
             // pictureBox4
             // 
             this.pictureBox4.Image = global::Unowhy_Tools_PE.Properties.Resources.shut;
-            this.pictureBox4.Location = new System.Drawing.Point(7, 341);
+            this.pictureBox4.Location = new System.Drawing.Point(7, 383);
             this.pictureBox4.Name = "pictureBox4";
             this.pictureBox4.Size = new System.Drawing.Size(38, 38);
             this.pictureBox4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -148,17 +187,27 @@
             // pictureBox3
             // 
             this.pictureBox3.Image = global::Unowhy_Tools_PE.Properties.Resources.cmd;
-            this.pictureBox3.Location = new System.Drawing.Point(7, 297);
+            this.pictureBox3.Location = new System.Drawing.Point(7, 340);
             this.pictureBox3.Name = "pictureBox3";
             this.pictureBox3.Size = new System.Drawing.Size(38, 38);
             this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox3.TabIndex = 4;
             this.pictureBox3.TabStop = false;
             // 
+            // pictureBox7
+            // 
+            this.pictureBox7.Image = global::Unowhy_Tools_PE.Properties.Resources.windef;
+            this.pictureBox7.Location = new System.Drawing.Point(7, 211);
+            this.pictureBox7.Name = "pictureBox7";
+            this.pictureBox7.Size = new System.Drawing.Size(38, 38);
+            this.pictureBox7.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox7.TabIndex = 4;
+            this.pictureBox7.TabStop = false;
+            // 
             // pictureBox2
             // 
             this.pictureBox2.Image = global::Unowhy_Tools_PE.Properties.Resources.folder;
-            this.pictureBox2.Location = new System.Drawing.Point(7, 253);
+            this.pictureBox2.Location = new System.Drawing.Point(7, 297);
             this.pictureBox2.Name = "pictureBox2";
             this.pictureBox2.Size = new System.Drawing.Size(38, 38);
             this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -178,53 +227,32 @@
             // pictureBox1
             // 
             this.pictureBox1.Image = global::Unowhy_Tools_PE.Properties.Resources.key;
-            this.pictureBox1.Location = new System.Drawing.Point(7, 212);
+            this.pictureBox1.Location = new System.Drawing.Point(7, 254);
             this.pictureBox1.Name = "pictureBox1";
             this.pictureBox1.Size = new System.Drawing.Size(38, 38);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox1.TabIndex = 4;
             this.pictureBox1.TabStop = false;
             // 
-            // wlubtn
-            // 
-            this.wlubtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.wlubtn.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.wlubtn.ForeColor = System.Drawing.Color.White;
-            this.wlubtn.Location = new System.Drawing.Point(223, 212);
-            this.wlubtn.Name = "wlubtn";
-            this.wlubtn.Size = new System.Drawing.Size(165, 37);
-            this.wlubtn.TabIndex = 0;
-            this.wlubtn.Text = "Windows Locking Unlocker";
-            this.wlubtn.UseVisualStyleBackColor = true;
-            this.wlubtn.Click += new System.EventHandler(this.wlubtn_Click);
-            // 
-            // label2
-            // 
-            this.label2.AutoSize = true;
-            this.label2.ForeColor = System.Drawing.Color.White;
-            this.label2.Location = new System.Drawing.Point(12, 148);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(66, 13);
-            this.label2.TabIndex = 6;
-            this.label2.Text = "by STY1001";
-            // 
             // Main
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Black;
-            this.ClientSize = new System.Drawing.Size(400, 387);
+            this.ClientSize = new System.Drawing.Size(400, 431);
             this.ControlBox = false;
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.pictureBox5);
             this.Controls.Add(this.pictureBox4);
             this.Controls.Add(this.pictureBox3);
+            this.Controls.Add(this.pictureBox7);
             this.Controls.Add(this.pictureBox2);
             this.Controls.Add(this.pictureBox6);
             this.Controls.Add(this.pictureBox1);
             this.Controls.Add(this.powerbtn);
             this.Controls.Add(this.cmdbtn);
+            this.Controls.Add(this.cmdrbtn);
             this.Controls.Add(this.eppbtn);
             this.Controls.Add(this.utbubtn);
             this.Controls.Add(this.wlubtn);
@@ -239,6 +267,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox7)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
@@ -263,6 +292,8 @@
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Button wlubtn;
         private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Button cmdrbtn;
+        private System.Windows.Forms.PictureBox pictureBox7;
     }
 }
 
