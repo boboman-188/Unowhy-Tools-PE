@@ -19,6 +19,7 @@ namespace Unowhy_Tools_PE
             SetProcessDPIAware();
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
+            WinPeDisplay.Configure();
             Application.Run(new Main());
         }
     }

@@ -57,6 +57,7 @@
       <DependentUpon>Main.cs</DependentUpon>
     </Compile>
     <Compile Include="DisplayLayout.cs" />
+    <Compile Include="WinPeDisplay.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <EmbeddedResource Include="Main.resx">
