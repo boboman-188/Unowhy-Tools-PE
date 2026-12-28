@@ -15,11 +15,7 @@ namespace Unowhy_Tools_PE
         public Main()
         {
             InitializeComponent();
-        }
-
-        private void Main_Load(object sender, EventArgs e)
-        {
-
+            Load += DisplayLayout.Fit;
         }
 
         private void powerbtn_Click(object sender, EventArgs e)

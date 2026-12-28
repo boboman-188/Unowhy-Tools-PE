@@ -15,6 +15,7 @@ namespace Unowhy_Tools_PE
         public Power()
         {
             InitializeComponent();
+            Load += DisplayLayout.Fit;
         }
 
         private void closebtn_Click(object sender, EventArgs e)
