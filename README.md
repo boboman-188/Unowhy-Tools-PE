@@ -21,10 +21,20 @@ It does not explicitly set a display mode.
 
 ### Compatibility build
 
-On a single low-resolution WinPE screen the launcher tries a higher mode
-advertised by the display driver, up to 1920×1200. It tests the mode first.
-Press Enter to keep it or Escape to revert. The launcher requests the previous
-mode after 15 seconds without confirmation. Firmware may expose only one mode.
+After WinPE initialization, the launcher queries the single active display
+for its preferred mode. It falls back to the first preferred EDID timing
+when the display API is unavailable and monitor records agree. It ranks
+driver-listed modes by native resolution, aspect ratio, pixel count and
+refresh rate. Without a preferred mode, it favors the largest available
+resolution that keeps both dimensions at least as large as the current ones.
+
+The launcher tests each candidate before switching. It checks the resulting
+resolution and requests the previous mode if that check fails. The change
+lasts for this WinPE session. There is no confirmation dialog or timed reset.
+Hold Shift as the launcher starts to skip switching. Multiple screens retain
+their current configuration. Firmware may expose only one mode, and the
+first startup console appears before display detection runs.
+
 The startup console uses 80 columns and 25 lines. Low-resolution sessions
 request smaller fonts for new consoles in the temporary WinPE profile.
 
@@ -51,9 +61,9 @@ for binary comparisons. The build includes the original artwork and targets
 
 ```sh
 ./build.sh "/path/to/Unowhy Tools PE 6.0.iso"
-sha256sum build/UTPE-compat.iso > build/compat.sha256
+sha256sum build/UTPE-auto.iso > build/auto.sha256
 ./build.sh "/path/to/Unowhy Tools PE 6.0.iso"
-sha256sum -c build/compat.sha256
+sha256sum -c build/auto.sha256
 ```
 
 On first use the script downloads six CABs from Microsoft Update Catalog.
@@ -62,7 +72,7 @@ and I²C packages including their catalogs. Keep CABs and generated images
 local. Later builds can run offline with the verified files in build/.
 
 The script pins the input by SHA-256, compiles with deterministic Mono,
-checks 240 layouts under Xvfb and updates image 1 with a fixed timestamp.
+checks 270 layouts under Xvfb and updates image 1 with a fixed timestamp.
 It verifies WIM resources and compares the embedded launcher to the build.
 This WIM has no optional integrity table. The corresponding warning is expected.
 

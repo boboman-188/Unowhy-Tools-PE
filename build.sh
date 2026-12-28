@@ -53,7 +53,7 @@ cp -- "$base" output.iso
 chmod u+w output.iso
 dd if=boot.wim of=output.iso bs=1M seek="${offset}B" conv=notrunc status=none
 bsdtar -xOf output.iso SOURCES/BOOT.WIM | cmp - boot.wim
-mv -T output.iso ../UTPE-compat.iso
+mv -T output.iso ../UTPE-auto.iso
 mv -T "$exe" "../$exe"
 cd ..
-sha256sum UTPE-compat.iso "$exe"
+sha256sum UTPE-auto.iso "$exe"
